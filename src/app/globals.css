@@ -60,7 +60,7 @@ button { cursor:pointer; }
 .product-card { border:1px solid #e3e3e3; border-radius:16px; overflow:hidden; background:#fff; transition:.25s ease; }
 .product-card:hover { transform:translateY(-3px); box-shadow:0 16px 35px rgba(0,0,0,.08); }
 .product-image-wrap { height:340px; position:relative; background:#f7f7f5; overflow:hidden; }
-.product-image { object-fit:contain; padding:18px; transition:.35s ease; }
+.product-image { object-fit:cover; object-position:top center; padding:0; transition:.35s ease; }
 .product-card:hover .product-image { transform:scale(1.035); }
 .sale-badge,.discount-badge { position:absolute; z-index:2; top:14px; padding:6px 9px; border-radius:5px; font-size:10px; font-weight:900; }
 .sale-badge { left:14px; background:var(--red); color:#fff; }
